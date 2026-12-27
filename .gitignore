@@ -1,0 +1,23 @@
+# Compiled output
+*.class
+
+# BlueJ generated files
+*.ctxt
+
+# macOS
+.DS_Store
+
+# Editor tooling
+.github/modernize/
+
+# Maven build output
+target/
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
